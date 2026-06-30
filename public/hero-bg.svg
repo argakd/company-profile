@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#2A2210" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#15120A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="vign" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="35%" stop-color="#000000" stop-opacity="0.1"/>
+      <stop offset="70%" stop-color="#000000" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#0C0C0C"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+
+  <!-- smoke wisps -->
+  <g opacity="0.18" stroke="#C9A96E" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M250 900 C 220 700, 380 650, 340 480 C 310 360, 460 320, 420 180"/>
+    <path d="M340 920 C 310 760, 460 700, 410 540 C 380 420, 520 380, 470 240"/>
+    <path d="M1250 940 C 1280 760, 1140 700, 1190 540 C 1220 420, 1080 380, 1130 220"/>
+    <path d="M1180 900 C 1210 720, 1080 660, 1120 500 C 1145 390, 1020 350, 1060 200"/>
+  </g>
+  <g opacity="0.1" stroke="#C9A96E" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <path d="M800 950 C 770 780, 920 720, 870 560 C 845 450, 980 410, 935 270"/>
+    <path d="M700 960 C 680 800, 800 760, 760 600 C 735 500, 850 460, 815 320"/>
+    <path d="M900 960 C 920 800, 1000 760, 960 600 C 940 500, 1050 460, 1010 320"/>
+  </g>
+
+  <!-- subtle gold particles -->
+  <g fill="#C9A96E" opacity="0.25">
+    <circle cx="420" cy="300" r="1.6"/>
+    <circle cx="1180" cy="260" r="1.4"/>
+    <circle cx="760" cy="200" r="1.8"/>
+    <circle cx="900" cy="340" r="1.3"/>
+    <circle cx="540" cy="420" r="1.5"/>
+    <circle cx="1080" cy="400" r="1.4"/>
+  </g>
+
+  <rect width="1600" height="1000" fill="url(#vign)"/>
+</svg>
